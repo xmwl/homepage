@@ -790,3 +790,36 @@ html.lightbox-open {
     height: 78px;
   }
 }
+
+/* Rebuilding the foundations
+–––––––––––––––––––––––––––––––––––––––––––––––––– */
+
+.work-note {
+  font-size: 14px;
+  line-height: 1.5;
+  font-style: italic;
+  color: var(--text-muted);
+  margin-bottom: var(--space-2);
+}
+
+.work-subhead--minor {
+  margin-top: var(--space-3);
+  padding-top: 0;
+  border-top: none;
+}
+
+.work-list:not(.work-list--spaced) + .work-body {
+  margin-top: var(--space-2);
+}
+
+.work-list--numbered {
+  counter-reset: work-step;
+}
+
+.work-list--numbered li {
+  counter-increment: work-step;
+}
+
+.work-list--numbered li::before {
+  content: counter(work-step) ".";
+}
