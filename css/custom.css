@@ -466,7 +466,8 @@ a:focus-visible {
   }
 }
 
-.work-shot img {
+.work-shot img,
+.work-shot video {
   display: block;
   width: 100%;
   height: auto;
