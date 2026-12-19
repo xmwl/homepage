@@ -1258,6 +1258,61 @@ html.lightbox-open {
   text-decoration: none;
 }
 
+/* Diagram: a row of surfaces standing on one shared base */
+.work-diagram {
+  padding: var(--space-2);
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--text-caption);
+}
+
+.work-diagram strong {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 15px;
+  line-height: 1.3;
+  color: var(--text);
+}
+
+.work-diagram-surfaces {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-1);
+  margin: 0 0 var(--space-1);
+  padding: 0;
+  list-style: none;
+}
+
+.work-diagram-surfaces li {
+  margin: 0;
+  padding: var(--space-2) 12px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.work-diagram-base {
+  padding: var(--space-2);
+  border: 2px solid var(--accent);
+  border-radius: 8px;
+  text-align: center;
+}
+
+@media (max-width: 860px) {
+  .work-diagram-surfaces {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 400px) {
+  .work-diagram-surfaces {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
 /* Stand-in until the real screenshot is added */
 .work-shot-placeholder {
   display: flex;
